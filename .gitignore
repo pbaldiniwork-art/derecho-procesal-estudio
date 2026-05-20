@@ -1,0 +1,29 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Playwright (testing)
+.playwright-mcp/
+test-results/
+playwright-report/
+
+# Screenshots locales de debug
+unir-*.png
+crucigrama-*.png
+*-debug.png
+
+# Node (por si en algún momento se agrega)
+node_modules/
+package-lock.json
+yarn.lock

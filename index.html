@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prueba Interactiva - Derecho Procesal Civil y Comercial (Parte General)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">⚖️</div>
+      <div>
+        <h1>Derecho Procesal Civil y Comercial</h1>
+        <p class="subtitle">Parte General · UNCuyo · Pruebas dinámicas basadas en el material de Verónica Cattaneo (2026)</p>
+      </div>
+    </div>
+    <div class="progress-global">
+      <div id="sessionInfo" class="session-info" style="display:none">
+        <span class="session-label">Prueba sobre</span>
+        <span id="sessionUnits" class="session-units"></span>
+      </div>
+      <button id="newTestBtn" class="btn" title="Generar nueva prueba (3-4 unidades al azar)">🎲 Nueva prueba</button>
+    </div>
+  </header>
+
+  <main class="main main-full">
+    <!-- Pantalla de bienvenida (sin prueba activa) -->
+    <div id="welcomeScreen" class="welcome-screen">
+      <div class="welcome-card">
+        <div class="welcome-icon">🎲</div>
+        <h2>Generá una prueba para empezar</h2>
+        <p>Cada prueba elige <strong>3 o 4 unidades</strong> al azar y combina actividades de cada una. Al terminar, recibís un diagnóstico con tu puntuación.</p>
+        <ul class="welcome-list">
+          <li>🃏 <strong>Flashcards:</strong> repaso libre (sin puntuación)</li>
+          <li>🎯 <strong>Quiz · ⚖️ V/F · ✏️ Completar · 🔗 Unir · 📊 Pretensiones · 🗺️ Cronología · 🧩 Crucigrama:</strong> actividades con puntaje</li>
+        </ul>
+        <button id="startTestBtn" class="btn btn-large">🎲 Comenzar prueba</button>
+      </div>
+    </div>
+
+    <!-- Vista de prueba activa -->
+    <div id="testView" style="display:none">
+      <div class="tabs" id="activityTabs">
+        <button class="tab active" data-tab="flashcards">🃏 Repaso</button>
+        <button class="tab" data-tab="quiz">🎯 Quiz</button>
+        <button class="tab" data-tab="vf">⚖️ V/F</button>
+        <button class="tab" data-tab="completar">✏️ Completar</button>
+        <button class="tab" data-tab="unir">🔗 Unir</button>
+        <button class="tab" data-tab="pretensiones">📊 Pretensiones</button>
+        <button class="tab" data-tab="linea">🗺️ Cronología</button>
+        <button class="tab" data-tab="crucigrama">🧩 Crucigrama</button>
+        <button class="tab tab-final" data-tab="diagnostico">📋 Diagnóstico</button>
+      </div>
+
+      <section class="unit-header">
+        <h2 id="activityTitle">Actividad</h2>
+        <p id="activityHint" class="activity-hint"></p>
+      </section>
+
+      <section id="content-flashcards" class="content active"></section>
+      <section id="content-quiz" class="content"></section>
+      <section id="content-vf" class="content"></section>
+      <section id="content-completar" class="content"></section>
+      <section id="content-unir" class="content"></section>
+      <section id="content-pretensiones" class="content"></section>
+      <section id="content-linea" class="content"></section>
+      <section id="content-crucigrama" class="content"></section>
+      <section id="content-diagnostico" class="content"></section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Material de repaso académico · Cada prueba combina unidades aleatorias · CPCCyT de Mendoza y CPCN</p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="data-2.js"></script>
+<script src="data-3.js"></script>
+<script src="data-4.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
